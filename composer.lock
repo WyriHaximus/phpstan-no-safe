@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "31fef7f103be6e12286c20866dfa2de6",
+    "content-hash": "121b63beb8a608759524fd3c86babb46",
     "packages": [],
     "packages-dev": [
         {
@@ -8555,16 +8555,16 @@
         },
         {
             "name": "wyrihaximus/makefiles",
-            "version": "0.15.5",
+            "version": "0.17.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WyriHaximus/Makefiles.git",
-                "reference": "e8ae025777e6e95b0503d8cd060787a5c123b5c0"
+                "reference": "d7c39d4018d01e147187b3bf0d236a3b07cae4a5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WyriHaximus/Makefiles/zipball/e8ae025777e6e95b0503d8cd060787a5c123b5c0",
-                "reference": "e8ae025777e6e95b0503d8cd060787a5c123b5c0",
+                "url": "https://api.github.com/repos/WyriHaximus/Makefiles/zipball/d7c39d4018d01e147187b3bf0d236a3b07cae4a5",
+                "reference": "d7c39d4018d01e147187b3bf0d236a3b07cae4a5",
                 "shasum": ""
             },
             "require": {
@@ -8576,7 +8576,7 @@
                 "infection/infection": "<0.32.0"
             },
             "require-dev": {
-                "wyrihaximus/test-utilities": "^14.7.0"
+                "wyrihaximus/test-utilities": "^15.0.0"
             },
             "type": "composer-plugin",
             "extra": {
@@ -8605,7 +8605,7 @@
             "description": "🧱 Makefile building blocks",
             "support": {
                 "issues": "https://github.com/WyriHaximus/Makefiles/issues",
-                "source": "https://github.com/WyriHaximus/Makefiles/tree/0.15.5"
+                "source": "https://github.com/WyriHaximus/Makefiles/tree/0.17.0"
             },
             "funding": [
                 {
@@ -8613,7 +8613,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-02T19:25:48+00:00"
+            "time": "2027-01-02T00:03:31+00:00",
+            "published-time": "2027-01-02T10:33:37+00:00"
         },
         {
             "name": "wyrihaximus/qa-tooling-wrapper",
@@ -8748,5 +8749,5 @@
     "platform-overrides": {
         "php": "8.4.13"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
